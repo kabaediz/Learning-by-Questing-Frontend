@@ -6,8 +6,8 @@ import QuestList from '../QuestList.vue'
 vi.mock('axios')
 
 const testQuests = [
-  { title: 'Quest A', module: 'Webtechnologien', status: 'TODO', xp: 10, createdBy: 'Ediz' },
-  { title: 'Quest B', module: 'Controlling', status: 'DONE', xp: 20, createdBy: 'Malik' },
+  { id: 1, title: 'Quest A', module: 'Webtechnologien', status: 'TODO', xp: 10, createdBy: 'Ediz' },
+  { id: 2, title: 'Quest B', module: 'Controlling', status: 'DONE', xp: 20, createdBy: 'Malik' },
 ]
 
 describe('QuestList', () => {
